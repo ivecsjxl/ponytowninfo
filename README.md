@@ -8,7 +8,10 @@ my friend requests are turned off on purpose, while i'm always happy to meet peo
 i'm not accepting whispers from people not in my friends list either at the moment, far too many weird remarks have been made and i'm really uncomfortable with receiving anymore from strangers! if you want to say anything then please leave messages on atabook instead. 
 
 anyways thats all i can think of writing, tldr i'm an afk warrior and don't interact with anyone unless i know you so uhh yeah! also check out the friends i sit with theyre all cool 
+
 mars/moon - @moonlghtfalls on toyhou.se go check out their amazing skins 🥺
+
 news - he has a github and such, find him in my following!
+
 noodle - same thing, he has a github and you can find him through my following! 
 
